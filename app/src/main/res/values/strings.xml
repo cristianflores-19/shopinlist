@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de Compras</string>
+    <string name="add_product">Agregar Producto</string>
+    <string name="filter">Filtrar</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_purchased">Comprado</string>
+    <string name="hint_product_name">Nombre del producto</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="filter_by_date">Filtrar por fecha</string>
+    <string name="filter_by_status">Filtrar por estado</string>
+    <string name="all">Todos</string>
+    <string name="edit_product">Editar Producto</string>
+    <string name="delete">Eliminar</string>
+    <string name="error_loading">Error al cargar los datos</string>
+</resources>
